@@ -1,0 +1,56 @@
+{
+  "name": "Day4 MCP Server - Calculator Info",
+  "nodes": [
+    {
+      "parameters": {
+        "path": "calculator-info"
+      },
+      "type": "@n8n/n8n-nodes-langchain.mcpTrigger",
+      "typeVersion": 2.1,
+      "position": [
+        -336,
+        -48
+      ],
+      "id": "9ca5d529-57c5-413c-8eee-e8b9a35fb467",
+      "name": "Calculator-Info",
+      "webhookId": "0f5145dd-728e-4115-8202-0d7c66da7c11"
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.toolCalculator",
+      "typeVersion": 1,
+      "position": [
+        -192,
+        160
+      ],
+      "id": "b461d834-3f9a-4add-a4e2-1a4bf3d10044",
+      "name": "Calculator"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Calculator": {
+      "ai_tool": [
+        [
+          {
+            "node": "Calculator-Info",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "23e3fa83-6624-4f23-b4d0-ff446aa94bbc",
+  "meta": {
+    "instanceId": "0f9337492051bdff649b5b3dadb5b98a32369fd49f90cefdf382d5b95b6eb9a5"
+  },
+  "nodeGroups": [],
+  "id": "DGslWdjbcYTCmhBI",
+  "tags": []
+}
